@@ -69,3 +69,60 @@ GitHub Issues를 이용해 주세요.
 
 앞으로도 실생활에 도움이 되는 프로그램을
 지속적으로 개발하겠습니다.
+
+
+---
+
+## 🌍 English Version
+
+### Pixel Image Tools - Free Batch Image Compressor
+
+Pixel Image Tools is a free online image compressor,
+resizer, and converter for bloggers, online sellers,
+content creators, and everyday users.
+
+### Try It for Free
+
+https://hoonkj.github.io/pixel-image-tools/en.html
+
+### Key Features
+
+- Batch process up to 30 images
+- Compress and resize images
+- Convert JPG, PNG, and WebP
+- Add custom text watermarks
+- Add filename prefixes
+- Compare original and converted file sizes
+- Download all processed images as a ZIP file
+- Korean and English language support
+
+### How to Use
+
+1. Open Pixel Image Tools.
+2. Select or drag and drop your images.
+3. Choose the output format, quality, and dimensions.
+4. Click Convert All.
+5. Download individual images or a ZIP file.
+
+### Privacy
+
+Image files are processed locally in your browser.
+No image uploads, registration, or installation required.
+Optional usage analytics can be accepted or declined.
+
+### Feedback
+
+Bug reports and feature requests are welcome
+through GitHub Issues.
+
+### Links
+
+- [English Version](https://hoonkj.github.io/pixel-image-tools/en.html)
+- [Korean Version](https://hoonkj.github.io/pixel-image-tools/)
+- [GitHub Repository](https://github.com/hoonkj/pixel-image-tools)
+
+### Developer
+
+- GitHub: hoonkj
+- Version: 1.2
+- Project: Pixel Image Tools
