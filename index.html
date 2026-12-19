@@ -4,14 +4,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="여러 이미지를 한 번에 크기 조절, JPG·PNG·WebP 변환, 압축, 워터마크 추가 및 다운로드하는 무료 도구입니다.">
 <title>픽셀정리 | 이미지 일괄 편집 도구</title>
+<link rel="alternate" hreflang="ko" href="https://hoonkj.github.io/pixel-image-tools/">
+<link rel="alternate" hreflang="en" href="https://hoonkj.github.io/pixel-image-tools/en.html">
+<link rel="alternate" hreflang="x-default" href="https://hoonkj.github.io/pixel-image-tools/en.html">
+<link rel="canonical" href="https://hoonkj.github.io/pixel-image-tools/">
 <style>
 :root{--ink:#182b3a;--muted:#637080;--blue:#185eaa;--pale:#eaf3ff;--line:#dbe3ea;--paper:#fff;--bg:#f5f7fa}*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.65 system-ui,-apple-system,"Malgun Gothic",sans-serif;color:var(--ink)}header{background:#102e46;color:#fff;padding:23px 5% 26px}header>div{max-width:1160px;margin:auto}header .brand{font-size:17px;font-weight:800;letter-spacing:-.5px;color:#b9ddff}h1{font-size:clamp(26px,4vw,38px);line-height:1.25;margin:12px 0 8px;letter-spacing:-1.5px}header p{margin:0;color:#d5e7f4}main{max-width:1160px;margin:26px auto;padding:0 20px}.layout{display:grid;grid-template-columns:330px minmax(0,1fr);gap:20px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:15px;padding:20px;box-shadow:0 3px 13px #142d4410}h2{font-size:19px;margin:0 0 16px;letter-spacing:-.5px}h3{font-size:15px;margin:15px 0 7px}label{display:block;font-weight:650;margin:9px 0 4px}input,select,button{font:inherit}input[type=text],input[type=number],select{width:100%;padding:9px 10px;border:1px solid #bfcdd9;border-radius:8px;background:white;color:var(--ink);min-width:0}input[type=range]{width:100%;accent-color:var(--blue)}input[type=checkbox]{accent-color:var(--blue);width:16px;height:16px;vertical-align:middle}button,.pick{border:1px solid var(--line);border-radius:9px;padding:9px 14px;font-weight:700;color:var(--ink);background:white;cursor:pointer;line-height:1.5;display:inline-block;text-align:center}button.primary,.pick{background:var(--blue);border-color:var(--blue);color:white}button:disabled{opacity:.45;cursor:not-allowed}button:hover:not(:disabled),.pick:hover{filter:brightness(.94)}button:focus-visible,input:focus-visible,select:focus-visible,.pick:focus-visible{outline:3px solid #82b6f5;outline-offset:2px}.sub{font-size:13px;color:var(--muted);margin:5px 0 10px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sep{margin:18px 0;border:0;border-top:1px solid var(--line)}.drop{border:2px dashed #98b9de;background:#f3f8fe;border-radius:12px;padding:27px 12px;text-align:center}.drop.drag{background:#d3eaff;border-color:var(--blue)}.drop p{margin:4px 0 12px}.drop strong{font-size:17px}.drop .mark{display:block;font-size:26px;line-height:1;color:var(--blue);font-weight:bold}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;align-items:center}.actions button{flex:1}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:15px 0}.stat{background:var(--bg);padding:12px;border-radius:10px;min-width:0}.stat span{color:var(--muted);font-size:12px;display:block}.stat strong{display:block;font-size:clamp(16px,2vw,22px);overflow-wrap:anywhere}.file{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:12px;align-items:center;padding:13px 0;border-top:1px solid var(--line)}.thumb{width:70px;height:70px;object-fit:contain;border-radius:8px;background:#e8edf2}.name{font-weight:700;overflow-wrap:anywhere}.meta{font-size:12px;color:var(--muted);overflow-wrap:anywhere}.file .controls{display:flex;flex-direction:column;gap:5px}.file button{font-size:12px;padding:5px 9px}.status{min-height:22px;font-size:14px;color:#235d92;overflow-wrap:anywhere}.error{color:#b12f35}.empty{text-align:center;padding:28px 10px;color:var(--muted);font-size:14px}.foot{font-size:13px;color:var(--muted);margin:22px 0;text-align:center}.notice{background:#eef7f1;color:#245a3b;padding:11px 14px;border-radius:9px;font-size:13px;margin-top:15px}.note{font-size:12px;color:var(--muted);margin:7px 0}fieldset{padding:0;margin:0;border:0;min-width:0}fieldset:disabled{opacity:.65}#fileInput{position:absolute;opacity:0;width:1px;height:1px}.wide{width:100%}@media(max-width:760px){.layout{grid-template-columns:1fr}.workspace{grid-row:1}main{padding:0 12px;margin:15px auto}.panel{padding:15px}.file{grid-template-columns:52px minmax(0,1fr) auto;gap:8px}.thumb{width:52px;height:52px}.stat{padding:8px}}
 
 .analytics-banner{max-width:1120px;margin:12px auto 18px;padding:14px 16px;background:#fff;border:1px solid #bdcddd;border-radius:12px;color:var(--ink);font-size:13px}.analytics-banner p{margin:3px 0 10px}.analytics-banner[hidden]{display:none}.analytics-banner .consent-actions{display:flex;gap:8px;flex-wrap:wrap}.privacy-link{background:none;border:none;color:#185eaa;text-decoration:underline;font-size:13px;padding:2px 7px;font-weight:600}
+.header-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.language{display:flex;gap:5px;align-items:center}.language a,.language span{font-size:13px;font-weight:700;color:#e8f3ff;border:1px solid #69869c;border-radius:7px;padding:5px 10px;text-decoration:none}.language a:hover{background:#34556f}.language span[aria-current="page"]{background:#fff;color:#102e46;border-color:#fff}
 </style>
 </head>
 <body>
-<header><div><div class="brand">PIXEL 정리</div><h1>이미지 일괄 편집 도구</h1><p>크기 조절, 용량 줄이기, 파일 형식 변환을 한 번에.</p></div></header>
+<header><div><div class="header-top"><div class="brand">PIXEL 정리</div><nav class="language" aria-label="언어 선택"><span aria-current="page">한국어</span><a id="languageLink" href="en.html" lang="en" hreflang="en">English</a></nav></div><h1>이미지 일괄 편집 도구</h1><p>크기 조절, 용량 줄이기, 파일 형식 변환을 한 번에.</p></div></header>
 <main><section id="analyticsBanner" class="analytics-banner" hidden aria-labelledby="analyticsTitle">
 <strong id="analyticsTitle">선택적 방문자 분석</strong>
 <p>동의하시면 Google Analytics가 방문·이용 통계(접속 정보, 이미지 변환 성공, 다운로드 요청)를 분석하기 위해 쿠키 및 유사 기술을 사용할 수 있습니다. 사진 원본, 파일명, 워터마크 내용은 분석 이벤트로 전송하지 않습니다. 거부해도 모든 편집 기능을 이용할 수 있습니다. 이전 선택은 아래 버튼에서 변경할 수 있습니다. <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></p>
@@ -32,7 +37,7 @@
 <div id="status" class="status" role="status" aria-live="polite">편집할 이미지를 선택해 주세요.</div><div id="list"><div class="empty">아직 추가된 이미지가 없습니다.</div></div>
 <div class="notice">이미지가 서버로 전송되지 않습니다. 모든 변환 작업은 현재 브라우저에서 수행됩니다.</div>
 <p class="note">JPG 변환 시 투명 영역은 흰색으로 표시됩니다. PNG는 무손실 형식이며 품질 슬라이더가 적용되지 않습니다. 움직이는 WebP는 정지 이미지로 저장될 수 있습니다. 결과에는 원본 메타데이터가 보존되지 않습니다.</p></section></div>
-<footer class="foot">픽셀정리 · 무료 체험판 v1.1 · 브라우저 기반 이미지 편집 도구<button type="button" id="analyticsSettings" class="privacy-link">방문자 분석 설정</button></footer>
+<footer class="foot">픽셀정리 · 무료 체험판 v1.2 · 브라우저 기반 이미지 편집 도구<button type="button" id="analyticsSettings" class="privacy-link">방문자 분석 설정</button></footer>
 </main>
 <script>
 'use strict';
@@ -54,7 +59,7 @@ function startAnalytics(){
 }
 function safeReferrer(){try{return document.referrer?new URL(document.referrer).origin+'/':''}catch{return ''}}
 function track(name,params={}){try{if(analyticsAllowed&&analyticsLoaded&&typeof window.gtag==='function')window.gtag('event',name,{...params,send_to:GA_ID});}catch{} }
-function clearAnalyticsCookies(){for(const item of document.cookie.split(';')){const key=item.trim().split('=')[0];if(/^pixeltool(?:_|$)/.test(key)){for(const path of ['/',location.pathname.replace(/[^/]*$/,'')]){document.cookie=key+'=; Max-Age=0; path='+path;document.cookie=key+'=; Max-Age=0; path='+path+'; domain='+location.hostname;}}}}
+function clearAnalyticsCookies(){for(const item of document.cookie.split(';')){const key=item.trim().split('=')[0];if(/^pixeltool(?:_|$)/.test(key)){for(const path of ['/', '/pixel-image-tools/',location.pathname.replace(/[^/]*$/,'')]){document.cookie=key+'=; Max-Age=0; path='+path;document.cookie=key+'=; Max-Age=0; path='+path+'; domain='+location.hostname;}}}}
 function chooseAnalytics(allowed){analyticsAllowed=allowed;saveConsent(allowed?'yes':'no');window['ga-disable-'+GA_ID]=!allowed;if(allowed)startAnalytics();else clearAnalyticsCookies();document.getElementById('analyticsBanner').hidden=true;}
 function initAnalytics(){
   const consent=storedConsent();
@@ -68,6 +73,7 @@ function initAnalytics(){
 initAnalytics();
 
 const $=id=>document.getElementById(id), files=[], MAX=30, MAXBYTES=30*1024*1024;let busy=false, nextId=0;
+document.getElementById("languageLink").addEventListener("click",e=>{if((busy||files.length)&&!confirm("언어를 변경하면 현재 편집 목록이 초기화됩니다. 계속할까요?"))e.preventDefault()});
 const fmt=n=>n<1024?n+' B':n<1048576?(n/1024).toFixed(1)+' KB':(n/1048576).toFixed(2)+' MB';
 function status(message,error=false){$('status').textContent=message;$('status').classList.toggle('error',error)}
 function removeResult(f){if(f.outUrl)URL.revokeObjectURL(f.outUrl);f.outUrl=null;f.blob=null;f.outName=null;f.w=null;f.h=null;f.error=null}
